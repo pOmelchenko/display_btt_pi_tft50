@@ -1,0 +1,17 @@
+[Unit]
+Description=Wake the Q6A TFT50 display on a tap at the GDM login screen
+After=display-manager.service
+
+[Service]
+ExecStart=/usr/bin/python3 -B /usr/local/libexec/q6a-greeter-touch-wake.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+RestrictAddressFamilies=AF_UNIX
+DevicePolicy=closed
+DeviceAllow=/dev/input/by-path/platform-a94000.i2c-event r
+
+[Install]
+WantedBy=graphical.target

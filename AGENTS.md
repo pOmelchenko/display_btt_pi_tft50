@@ -12,17 +12,12 @@ touch and greeter startup after reboot. Record rollback and prior profiles.
   changes, track each independent result in this repository with context,
   acceptance, prerequisites, a verification method and a source link. Link
   the issue from the relevant record. Keep questions and local work read-only.
-- When working with Scann3r, verify the original issue and PR separately in
-  [Project 3](https://github.com/users/pOmelchenko/projects/3). Check by full
-  URL before adding missing items. Verify Status, Priority and one Subproject
-  by outcome (usually Hardware). Preserve manual choices. If access is limited,
-  report missing fields. A repository link alone does not add cards.
 - Use native sub-issues for independent parts and blocking links for required
-  inputs. Check for cycles. Reference consumer work by full URL. Leave product
-  integration, pinned revisions and scanner acceptance with the consumer.
-  This package must work without a consumer checkout.
+  inputs. Check for cycles. Keep implementation and test evidence here.
+  Applications that use this package manage their own integration and releases.
 - Target `main`. Use `Refs #N` for intermediate PRs. Use `Closes #N` only when
-  merge satisfies all criteria. Keep pending physical checks open in
-  Verification. Separate offline tests from measurements on the named fixture.
-  Link the exact revision and results before closing and check Done afterward.
-  Do not publish private configurations, raw logs or device identifiers.
+  merging satisfies every criterion. After merge, check the linked issue.
+  If physical tests remain, keep it open and record the next procedure.
+  Distinguish offline checks from measurements on the named fixture. Link
+  the exact revision and results before closing. Keep private configurations,
+  raw logs and device identifiers out of public records.

@@ -27,3 +27,12 @@ DTB этого ядра, включая конфигурацию с тремя �
 по касанию. [Установка и проверка пробуждения](docs/guides/sbc/radxa_dragon_q6a.md#пробуждение-экрана-входа-по-касанию).
 
 [Подключение, установка, проверка и откат](docs/guides/sbc/radxa_dragon_q6a.md)
+
+## Qualification issues
+
+- Unified profile · [#3](https://github.com/pOmelchenko/display_btt_pi_tft50/issues/3)
+- Greeter restart · [#4](https://github.com/pOmelchenko/display_btt_pi_tft50/issues/4)
+- Input and resume · [#5](https://github.com/pOmelchenko/display_btt_pi_tft50/issues/5)
+
+Check the linked issues for scope, prerequisites and current decisions.
+Only the documented test configuration carries a hardware result.
